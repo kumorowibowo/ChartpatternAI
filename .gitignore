@@ -1,0 +1,60 @@
+# ===============================
+# ChartPatternAI - Git Ignore
+# ===============================
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Logs & outputs
+logs/
+*.log
+*.txt
+*.jsonl
+
+# Data files
+cleaned_data/
+weak_labels/
+raw_data/
+data/
+datasets/
+*.csv
+*.parquet
+*.feather
+*.xls
+*.xlsx
+
+# Model checkpoints
+*.ckpt
+*.pth
+*.h5
+*.pt
+*.onnx
+
+# Simulation & run results
+runs/
+*.pkl
+*.npz
+
+# Reports
+*.pdf
+*.html
+*.md~
+*.bak
+.DS_Store
+
+# IDE & OS
+.vscode/
+.idea/
+Thumbs.db
